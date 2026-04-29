@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dssp-29-apr-test
+  description: Node app that displays time - named dssp-29-apr-test
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/dssp-29-apr-test
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/dssp-29-apr-test/main
+    argocd/app-name: dssp-29-apr-test
+    backstage.io/kubernetes-id: dssp-29-apr-test
+    backstage.io/kubernetes-namespace: default
+    sonarqube.org/project-key: dssp-29-apr-test
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
